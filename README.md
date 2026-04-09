@@ -1,16 +1,71 @@
-# React + Vite
+# 🚀 PopX React Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 **Live Demo:** https://assignment-murex-beta.vercel.app/
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Overview
+This project is a frontend implementation of a mobile-style PopX user flow based on the provided Adobe XD design.  
+It includes user authentication screens and basic state management using React.
 
-## React Compiler
+The goal of this assignment was to create a clean, responsive, and functional UI while maintaining good code structure and usability.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔹 Welcome Screen  
+- 🔹 User Signup (Create Account)  
+- 🔹 User Login  
+- 🔹 Account Settings Page  
+- 🔹 Form validation (basic required fields)  
+- 🔹 Navigation using React Router  
+- 🔹 LocalStorage-based data persistence  
+- 🔹 Mobile app-like UI layout  
+- 🔹 Reusable components (Input, Button)
+
+---
+
+## 🧠 Functionality
+
+### 🔸 Signup
+- Users can enter their details (name, phone, email, password, company, agency status)
+- Data is stored in **localStorage**
+- Redirects to Account page after successful submission
+
+### 🔸 Login
+- Validates user credentials with stored data
+- Successful login redirects to Account page
+- Shows alert for invalid credentials
+
+### 🔸 Account Page
+- Displays user details dynamically from localStorage
+- Includes profile section and additional user info
+
+---
+
+## 🛠️ Tech Stack
+
+- ⚛️ React (Vite)
+- 🎨 Tailwind CSS
+- 🌐 React Router DOM
+- 💾 LocalStorage (for persistence)
+- 🚀 Vercel (Deployment)
+
+---
+
+
+## 🚀 How to Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+
+# Navigate to project
+cd your-repo-name
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
